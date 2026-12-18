@@ -1,0 +1,17 @@
+{
+  "name": "ent-vsic-industry-codes",
+  "displayName": "Tra cứu và bổ sung mã ngành VSIC kinh doanh có điều kiện",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ent-vsic-industry-codes",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tra cứu và bổ sung mã ngành VSIC kinh doanh có điều kiện - Hỗ trợ tra cứu mã ngành kinh tế cấp 4 theo Hệ thống ngành kinh tế Việt Nam (VSIC 2018) | AI Skill Pháp lý DN",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ent-vsic-industry-codes cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ent-vsic-industry-codes"
+  ]
+}
